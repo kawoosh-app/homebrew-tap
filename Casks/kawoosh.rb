@@ -1,6 +1,6 @@
 cask "kawoosh" do
-  version "1.2.0"
-  sha256 "43e3ab7d9bd915354353c6ca250ec5e8dee9112ae16c46c8b48d174d697b291c"
+  version "1.3.0"
+  sha256 "e0763a414474828ccd5788a509911b35283e1e3a7d64725d1024e4953ba9100f"
 
   url "https://downloads.kawoosh.app/releases/Kawoosh-#{version}.dmg"
   name "Kawoosh"
